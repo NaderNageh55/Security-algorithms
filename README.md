@@ -169,30 +169,5 @@ Two parties agree on a shared secret over a public channel.
 
 ---
 
-## ⚠️ Disclaimer
 
-> This project is for **educational purposes only**.  
-> Some algorithms (DES, MD5) are considered weak by modern standards  
-> and should not be used in production systems.
 
----
-
-## 🤝 Contributions
-
-- Add more security algorithms
-- Improve performance
-- Add unit tests
-- Complete AES full implementation
-
----
-
-## 📜 License
-
-MIT License — free to use and modify.
-
----
-
-## 👤 Author
-
-**Nader Nageh**  
-🔗 [GitHub](https://github.com/NaderNageh55)
